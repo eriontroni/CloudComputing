@@ -265,6 +265,7 @@ exports.getComments = async (req, res, next) => {
       ORDER BY c.created_at DESC
       OFFSET @offset ROWS FETCH NEXT @limit ROWS ONLY
     `);
+    
     res.json({ success: true, data: result.recordset });
   } catch (err) { next(err); }
 };

@@ -7,7 +7,11 @@
       "Bash(New-Item -ItemType Directory -Force -Path \"C:\\\\Users\\\\Lenovo\\\\source\\\\repos\\\\CloudComputing\\\\frontend\\\\src\\\\pages\",\"C:\\\\Users\\\\Lenovo\\\\source\\\\repos\\\\CloudComputing\\\\frontend\\\\src\\\\components\",\"C:\\\\Users\\\\Lenovo\\\\source\\\\repos\\\\CloudComputing\\\\frontend\\\\src\\\\services\",\"C:\\\\Users\\\\Lenovo\\\\source\\\\repos\\\\CloudComputing\\\\frontend\\\\src\\\\hooks\",\"C:\\\\Users\\\\Lenovo\\\\source\\\\repos\\\\CloudComputing\\\\frontend\\\\src\\\\context\",\"C:\\\\Users\\\\Lenovo\\\\source\\\\repos\\\\CloudComputing\\\\database\")",
       "Bash(Write-Host \"Folders created\")",
       "PowerShell(Get-ChildItem -Path \"C:\\\\Users\\\\Lenovo\\\\source\\\\repos\\\\CloudComputing\" -Recurse -File | Where-Object { $_.FullName -notmatch \"node_modules\" } | Select-Object -ExpandProperty FullName | ForEach-Object { $_.Replace\\(\"C:\\\\Users\\\\Lenovo\\\\source\\\\repos\\\\CloudComputing\\\\\",\"\"\\) } | Sort-Object)",
-      "PowerShell(az --version 2>&1 | Select-Object -First 3)"
+      "PowerShell(az --version 2>&1 | Select-Object -First 3)",
+      "Bash(dir C:\\\\Users\\\\Lenovo\\\\source\\\\repos\\\\CloudComputing *)",
+      "Bash(dir \"C:\\\\Users\\\\Lenovo\\\\source\\\\repos\\\\CloudComputing\\\\backend\")",
+      "Bash(dir \"C:\\\\Users\\\\Lenovo\\\\source\\\\repos\\\\CloudComputing\\\\frontend\\\\src\")",
+      "Bash(dir C:\\\\Users\\\\Lenovo\\\\source\\\\repos\\\\CloudComputing\\\\backend\\\\routes *)"
     ]
   }
 }
